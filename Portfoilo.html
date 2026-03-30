@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayantika Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Basic CSS reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Manrope', sans-serif;
+            line-height: 1.6;
+            color: #1583c7;
+            background-color: #f9f9f9;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+    </style>
+</head>
+<body>
+    <header class="site-header" id="home">
+        <div class="container header-inner">
+            <a href="#home" class="logo">Ayantika</a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+            <nav class="site-nav" id="siteNav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" aria-label="Hero section">
+            <div class="hero-bg"></div>
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="small-intro">Hello, I'm</p>
+                    <h1>Ayantika</h1>
+                    <h1>And I am a <span id="typed-text" class="typed-text"></span></h1>
+                    <p class="hero-subtitle">A passionate front-end developer building modern digital experiences.<br>I always like to create things that are both functional and beautiful.<br>My hobbies are Photography, UI/UX Design, and Video Editing</p>
+                    <div class="hero-actions">
+                        <a class="btn primary" href="#projects">View Work</a>
+                        <a class="btn outline" href="#contact">Let's Talk</a>
+                        <a class="btn outline" href="https://docs.google.com/document/d/1WjA8eIup3z2zeRhLdV-25HEhnfrAIOKJ/edit?usp=sharing&ouid=100463314650069494811&rtpof=true&sd=true">Download Resume</a>
+                        <a class="btn outline" href="https://www.linkedin.com/in/ayantika-dutta-55840a1b5/" target="_blank">LinkedIn</a>
+                    </div>
+                </div>
+                <div class="about-box">
+                   <img src="oop.png" alt="Ayantika profile portrait" />
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container section-grid">
+                <div class="section-text">
+                    <h2>About Me</h2>
+                    <p>With experience in HTML, CSS, JavaScript, and UI/UX design, I create polished and responsive websites. My focus is clean code, accessibility, and delightful interactions.</p>
+                    <ul class="about-list">
+                        <li> Video Editing </li>
+                        <li>Responsive design</li>
+                        <li>Performance-first</li>
+                        <li>Cross-browser compatibility</li>
+                        <li>Strong team collaboration</li>
+                    </ul>
+                </div>
+                 <img src="oppk.png" alt="About Ayantika" />
+            </div>
+        </section>
+
+        <section id="projects" class="section section-alt">
+            <div class="container">
+                <h2>Projects</h2>
+                <div class="card-highlight">
+
+                    <article class="card card-featured">
+                        <div class="card-tag">Content Writing</div>
+                        <h3>Personal Portfolio</h3>
+                        <p>A modern, responsive portfolio site showcasing projects with smooth animations and clean design.</p>
+                        <a href="https://1drv.ms/w/c/f6cbbd7e705e8474/IQBX_jzLE9FQTYpD6n_kmmSNAf-gD-pQo6zA7UvG0BBRIAc?e=C8LBBg" class="card-link">Explore</a>
+                    </article>
+                <div class="cards-grid">
+                    <article class="card">
+                        <div class="card-tag">Web</div>
+                        <h3>Corporate Portfolio</h3>
+                        <p>Modern company site with smooth transitions and accessibility-first structure.</p>
+                        <a href="https://gray-belita-92.tiiny.site" class="card-link">Explore</a>
+                    </article>
+                    <article class="card">
+                        <div class="card-tag">UI/UX</div>
+                        <h3>Design System</h3>
+                        <p>Component library with color tokens, icons, and reusable patterns for scalable interfaces.</p>
+                        <a href="https://www.figma.com/design/WMrk2zUBz8MHPURhDQGvZJ/Untitled?t=W2cU6lOtyA48s1IJ-0" class="card-link">Explore</a>
+                    </article>
+                    <article class="card">
+                        <div class="card-tag">JavaScript</div>
+                        <h3>Interactive Dashboard</h3>
+                        <p>Dynamic data charts, filters, and story-driven analytics using Chart.js and vanilla JS.</p>
+                        <a href="https://docs.google.com/spreadsheets/d/1130c6Z53QL4lNO0i-V2JAKpmHE-krcjj3c_e2WzD_eQ/edit?pli=1&gid=0#gid=0" class="card-link">Explore</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="container">
+                <h2>Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-item"><h4>UX Design</h4><div class="skill-bar"><div style="width: 95%;"></div></div></div>
+                    <div class="skill-item"><h4>Content Writing</h4><div class="skill-bar"><div style="width: 95%;"></div></div></div>
+                    <div class="skill-item"><h4>Photography</h4><div class="skill-bar"><div style="width: 95%;"></div></div></div>
+                    <div class="skill-item"><h4>HTML</h4><div class="skill-bar"><div style="width: 95%;"></div></div></div>
+                    <div class="skill-item"><h4>CSS</h4><div class="skill-bar"><div style="width: 92%;"></div></div></div>
+                    <div class="skill-item"><h4>JavaScript</h4><div class="skill-bar"><div style="width: 88%;"></div></div></div>
+                    <div class="skill-item"><h4>React</h4><div class="skill-bar"><div style="width: 80%;"></div></div></div>
+                    <div class="skill-item"><h4>Figma</h4><div class="skill-bar"><div style="width: 85%;"></div></div></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section section-alt">
+            <div class="container">
+                <h2>Contact</h2>
+                <p>Let's make something great together. Send me a message and I'll get back to you soon.</p>
+                <form id="contactForm" class="contact-form" novalidate>
+                    <input type="text" name="name" id="name" placeholder="Your name" required>
+                    <input type="email" name="email" id="email" placeholder="Your email" required>
+                    <textarea name="message" id="message" rows="5" placeholder="Your message" required></textarea>
+                    <button type="submit" class="btn primary">Send Message</button>
+                    <p class="form-status" id="formStatus" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Ayantika | Built with HTML, CSS, JS</p>
+            <div class="social">
+                <a href="#">LinkedIn</a>
+                <a href="#">GitHub</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js">
+
+    </script>
+</body>
+</html>
